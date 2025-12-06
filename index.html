@@ -1,0 +1,326 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LifeLink Technologies™ – Protecting Every Moment</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="LifeLink Technologies — smart medical band and station that detect falls and cardiac distress in seconds." />
+  <style>
+    :root {
+      --bg-dark: #0b1120;
+      --bg-light: #f3f4f6;
+      --accent: #14b8a6;
+      --text-main: #0f172a;
+      --text-muted: #6b7280;
+      --white: #ffffff;
+      --max-width: 1080px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-light);
+      line-height: 1.5;
+    }
+    header {
+      background: radial-gradient(circle at top left, #1f2937, var(--bg-dark));
+      color: var(--white);
+      padding: 16px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      margin-left: 16px;
+      font-size: 0.9rem;
+    }
+    nav a:hover {
+      color: var(--accent);
+    }
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+    section {
+      padding: 40px 0;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1.5fr);
+      gap: 32px;
+      align-items: center;
+    }
+    .hero-title {
+      font-size: 2.4rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .hero-tagline {
+      font-size: 1.1rem;
+      color: #e5e7eb;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      color: #d1d5db;
+      margin-bottom: 20px;
+    }
+    .hero-cta a {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      margin-right: 10px;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--bg-dark);
+      font-weight: 600;
+    }
+    .btn-secondary {
+      border: 1px solid #4b5563;
+      color: #e5e7eb;
+    }
+    .hero-card {
+      background: rgba(15,23,42,0.9);
+      border-radius: 16px;
+      padding: 20px;
+      border: 1px solid #1f2937;
+      color: #e5e7eb;
+      font-size: 0.9rem;
+    }
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+    }
+    .muted {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 16px;
+    }
+    .card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: 0 1px 2px rgba(15,23,42,0.1);
+      font-size: 0.95rem;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 0.75rem;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: #e5f9f6;
+      color: #047857;
+      margin-bottom: 6px;
+    }
+    ul {
+      margin-top: 8px;
+      padding-left: 18px;
+      font-size: 0.95rem;
+    }
+    footer {
+      background: var(--bg-dark);
+      color: #9ca3af;
+      padding: 24px 16px;
+      font-size: 0.8rem;
+    }
+    footer .inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    footer a {
+      color: #e5e7eb;
+      text-decoration: none;
+      margin-right: 12px;
+    }
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      nav {
+        display: none;
+      }
+      header {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+    <div class="logo">LifeLink Technologies™</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#how">How It Works</a>
+      <a href="#families">For Families</a>
+      <a href="#clinics">For Clinics</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="home" style="border-bottom:none;">
+    <div class="hero" style="background: radial-gradient(circle at top left, #111827, #020617); padding: 32px 24px; border-radius: 24px; color:#e5e7eb;">
+      <div>
+        <div class="pill">Protecting Every Moment</div>
+        <h1 class="hero-title">Smart emergency detection for the people you love.</h1>
+        <p class="hero-tagline">LifeLink is a medical-grade band and station that detect falls and cardiac distress in seconds — and alert the people who can help.</p>
+        <p>Built for families, clinics, and care facilities that can’t afford to “wait and see” when something goes wrong.</p>
+        <div class="hero-cta">
+          <a href="#products" class="btn-primary">Explore LifeLink Band</a>
+          <a href="#families" class="btn-secondary">For families &amp; caregivers</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3 style="margin-bottom:8px;">The LifeLink System</h3>
+        <p>• Wrist-worn LifeLink Band monitors heart and motion.</p>
+        <p>• Station Pod listens for alerts and routes them securely.</p>
+        <p>• Cloud &amp; apps (future phase) connect everyone who needs to know.</p>
+        <p class="muted" style="margin-top:10px;">Designed like a medical device, not just another gadget.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <h2>LifeLink Products</h2>
+    <p class="muted">A simple system with two core devices: a smart band on the wrist and a pod in the room.</p>
+    <div class="grid-3">
+      <div class="card">
+        <div class="pill">LifeLink Band</div>
+        <h3>On-wrist emergency detection</h3>
+        <p>Monitors heart rate and motion using medical-grade sensors and intelligent algorithms.</p>
+        <ul>
+          <li>Heart rate via PPG</li>
+          <li>Fall detection (drop → impact → inactivity)</li>
+          <li>24+ hour battery life</li>
+          <li>Skin-safe, comfortable design</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="pill">Station Pod</div>
+        <h3>The safety hub for the room</h3>
+        <p>Receives alerts from LifeLink Bands, forwards them to caregivers or systems, and keeps bands charged.</p>
+        <ul>
+          <li>Supports up to 4 bands</li>
+          <li>WiFi / Ethernet connectivity (MVP design)</li>
+          <li>Local event buffering if network drops</li>
+          <li>Simple magnetic dock charging</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="pill">Future Platform</div>
+        <h3>Cloud &amp; clinical integrations</h3>
+        <p>Over time, LifeLink will connect to dashboards, EMR links, and analytics for providers and families.</p>
+        <ul>
+          <li>Secure cloud alert routing</li>
+          <li>Caregiver and family apps</li>
+          <li>Clinical dashboards &amp; APIs</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How LifeLink Works</h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3>1. Wear the band</h3>
+        <p>The LifeLink Band quietly monitors heart rate and motion throughout the day.</p>
+      </div>
+      <div class="card">
+        <h3>2. Detect &amp; verify</h3>
+        <p>When a fall or dangerous pattern is detected, LifeLink verifies it with a multi-step logic chain.</p>
+        <ul>
+          <li>Rapid drop</li>
+          <li>Impact spike</li>
+          <li>Post-impact inactivity</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>3. Alert &amp; route</h3>
+        <p>Confirmed emergencies are sent to the Station Pod, which routes alerts to caregivers, staff, or systems.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="families">
+    <h2>For Families &amp; Caregivers</h2>
+   <p class="mut       <p class="muted">LifeLink helps you look after parents, grandparents, or loved ones who live alone or are at higher risk.</p>
+      <div class="card" style="margin-top:16px;">
+        <p>LifeLink provides peace of mind without cameras, complicated apps, or check-in calls.</p>
+        <ul>
+          <li>Alerts you instantly if they fall.</li>
+          <li>Works quietly in the background.</li>
+          <li>Band charges easily in the Station Pod.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="clinics">
+      <h2>For Clinics &amp; Facilities</h2>
+      <p class="muted">A lightweight, room-level safety system for high-risk patients.</p>
+      <div class="card" style="margin-top:16px;">
+        <ul>
+          <li>Fall &amp; cardiac distress alerts.</li>
+          <li>Room pod monitors up to 4 bands.</li>
+          <li>Local event buffering for reliability.</li>
+          <li>Optional integrations (future phase): EMR, dashboards, nurse call systems.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact LifeLink</h2>
+      <p class="muted">Pilot programs, partnerships, or early access inquiries.</p>
+      <div class="card" style="margin-top:16px;">
+        <p><strong>Email:</strong> support@lifelinktechnologies.com (placeholder)</p>
+        <p style="margin-top:8px;">Please include your name, organization (if any), and how you'd like to use LifeLink.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="inner">
+      <div>© <span id="year"></span> LifeLink Technologies™ — Protecting Every Moment</div>
+      <div>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+
+</body>
+</html>
